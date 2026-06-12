@@ -1,0 +1,124 @@
+@import "tailwindcss";
+
+/* ==========================================
+   RESET
+========================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+}
+
+body {
+  font-family: "DM Sans", sans-serif;
+  background: #EEF4FB;
+}
+
+/* ==========================================
+   GLOBAL LINKS
+========================================== */
+
+a {
+  text-decoration: none;
+}
+
+/* ==========================================
+   DESIGN TOKENS
+========================================== */
+
+:root {
+
+  --navy-900: #041E52;
+
+  --navy-800: #062D6E;
+
+  --blue-600: #0A5FD8;
+
+  --teal-500: #2EB8E6;
+
+  --green-500: #16A34A;
+
+  --amber-500: #D97706;
+
+  --red-500: #DC2626;
+
+  --bg: #EEF4FB;
+
+  --card: #FFFFFF;
+
+  --border: #D7E3F4;
+
+  --text-primary: #0F172A;
+
+  --text-muted: #64748B;
+
+  --font-primary: "DM Sans", sans-serif;
+
+  --font-mono: "IBM Plex Mono", monospace;
+}
+
+/* ==========================================
+   APP LAYOUT
+========================================== */
+
+.app-layout {
+
+  display: flex;
+
+  min-height: calc(100vh - 50px);
+
+  background: var(--bg);
+}
+
+/* ==========================================
+   PAGE CONTENT
+========================================== */
+
+.content-area {
+
+  flex: 1;
+
+  padding: 24px;
+
+  overflow-x: auto;
+
+  overflow-y: auto;
+}
+
+/* ==========================================
+   SIDEBAR OVERLAY
+========================================== */
+
+.sidebar-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  background:
+    rgba(0,0,0,.45);
+
+  backdrop-filter: blur(2px);
+
+  z-index: 998;
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 767px) {
+
+  .content-area {
+
+    padding: 16px;
+  }
+}

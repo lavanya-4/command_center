@@ -1,0 +1,367 @@
+/* ==========================================
+   SIDEBAR
+========================================== */
+
+.sidebar {
+
+  width: 220px;
+
+  height: calc(100vh - 50px);
+
+  flex-shrink: 0;
+
+  background: linear-gradient(
+    180deg,
+    #041E52 0%,
+    #062D6E 100%
+  );
+
+  border-right: 1px solid
+    rgba(46,184,230,.10);
+
+  padding-top: 18px;
+
+  font-family: "DM Sans", sans-serif;
+
+  overflow-y: auto;
+
+  overflow-x: hidden;
+
+  position: sticky;
+
+  top: 50px;
+
+  transition: all .25s ease;
+
+  box-shadow:
+    inset -1px 0 0 rgba(255,255,255,.03);
+}
+
+/* ==========================================
+   SECTION
+========================================== */
+
+.sidebar-section {
+
+  padding: 0 14px;
+
+  margin-bottom: 28px;
+}
+
+/* ==========================================
+   SECTION TITLE
+========================================== */
+
+.sidebar-label {
+
+  font-size: 10px;
+
+  font-weight: 700;
+
+  letter-spacing: .16em;
+
+  text-transform: uppercase;
+
+  color:
+    rgba(46,184,230,.45);
+
+  margin-bottom: 10px;
+
+  padding-left: 4px;
+}
+
+/* ==========================================
+   ITEM
+========================================== */
+
+.sidebar-item {
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 11px 14px;
+
+  margin-bottom: 6px;
+
+  border-radius: 10px;
+
+  color:
+    rgba(255,255,255,.82);
+
+  cursor: pointer;
+
+  transition: all .18s ease;
+
+  border: 1px solid transparent;
+}
+
+.sidebar-item:hover {
+
+  background:
+    rgba(255,255,255,.06);
+
+  border-color:
+    rgba(255,255,255,.06);
+
+  color: white;
+
+  transform: translateX(2px);
+}
+
+/* ==========================================
+   ACTIVE ITEM
+========================================== */
+
+.sidebar-item.active {
+
+  background:
+    rgba(46,184,230,.10);
+
+  border:
+    1px solid rgba(46,184,230,.35);
+
+  color:
+    #2EB8E6;
+
+  box-shadow:
+    0 0 12px rgba(46,184,230,.15);
+
+  font-weight: 600;
+}
+
+.sidebar-item.active .sidebar-icon-box {
+
+  background:
+    rgba(46,184,230,.18);
+
+  color:
+    #2EB8E6;
+}
+
+/* ==========================================
+   ITEM TEXT
+========================================== */
+
+.sidebar-name {
+
+  font-size: 13px;
+
+  font-weight: 500;
+
+  line-height: 1.4;
+}
+
+/* ==========================================
+   BADGE
+========================================== */
+
+.sidebar-badge {
+
+  min-width: 24px;
+
+  height: 24px;
+
+  border-radius: 999px;
+
+  background:
+    rgba(46,184,230,.12);
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  font-size: 10px;
+
+  font-weight: 600;
+
+  color:
+    #AEEBFF;
+
+  flex-shrink: 0;
+}
+
+/* ==========================================
+   CUSTOM SCROLLBAR
+========================================== */
+
+.sidebar::-webkit-scrollbar {
+
+  width: 6px;
+}
+
+.sidebar::-webkit-scrollbar-track {
+
+  background:
+    rgba(255,255,255,.03);
+}
+
+.sidebar::-webkit-scrollbar-thumb {
+
+  background:
+    rgba(46,184,230,.22);
+
+  border-radius: 999px;
+}
+
+.sidebar::-webkit-scrollbar-thumb:hover {
+
+  background:
+    rgba(46,184,230,.40);
+}
+
+/* ==========================================
+   ICONS
+========================================== */
+
+.sidebar-left {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+
+  min-width: 0;
+}
+
+.sidebar-icon {
+
+  width: 18px;
+
+  height: 18px;
+
+  flex-shrink: 0;
+
+  color: inherit;
+
+  transition: .2s;
+}
+
+/* ==========================================
+   ICON BOX
+========================================== */
+
+.sidebar-icon-box {
+
+  width: 30px;
+
+  height: 30px;
+
+  border-radius: 8px;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  flex-shrink: 0;
+}
+
+.sidebar-icon {
+
+  width: 16px;
+
+  height: 16px;
+}
+
+/* ==========================================
+   ICON COLORS
+========================================== */
+
+.icon-teal {
+
+  background:
+    rgba(46,184,230,.12);
+
+  color:
+    #2EB8E6;
+}
+
+.icon-blue {
+
+  background:
+    rgba(10,95,216,.12);
+
+  color:
+    #0A5FD8;
+}
+
+.icon-amber {
+
+  background:
+    rgba(217,119,6,.12);
+
+  color:
+    #D97706;
+}
+
+.icon-purple {
+
+  background:
+    rgba(124,58,237,.12);
+
+  color:
+    #8B5CF6;
+}
+
+.icon-red {
+
+  background:
+    rgba(220,38,38,.12);
+
+  color:
+    #DC2626;
+}
+
+.icon-warning {
+
+  background:
+    rgba(245,158,11,.12);
+
+  color:
+    #F59E0B;
+}
+
+.icon-green {
+
+  background:
+    rgba(22,163,74,.12);
+
+  color:
+    #16A34A;
+}
+/* ==========================================
+   MOBILE DRAWER
+========================================== */
+
+@media (max-width: 767px) {
+
+  .sidebar {
+
+    position: fixed;
+
+    top: 50px;
+
+    left: -240px;
+
+    width: 240px;
+
+    height: calc(100vh - 50px);
+
+    z-index: 999;
+
+    transition:
+      left .25s ease;
+  }
+
+  .sidebar.open {
+
+    left: 0;
+  }
+}
